@@ -1,0 +1,1 @@
+At Satva, Organic means Quality. By offering all natural clothing Satva strives to create a balance between planet, people, production, profits and philanthropy. Besides satisfying the needs of customers, Satva is committed to promoting holistic, ethical and harmonious ecosystem.
